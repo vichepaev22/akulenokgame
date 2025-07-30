@@ -141,26 +141,26 @@ const instructionsMap = {
 
 // Сопоставление категорий с путями к иконкам для визуального представления игр.
 const iconMap = {
-  'мяч': 'icons/ball.png',
-  'скорость': 'icons/speed.png',
-  'координация': 'icons/coordination.png',
-  'борьба': 'icons/competition.png',
-  'эстафета': 'icons/competition.png',
-  'парная': 'icons/pair.png',
-  'ныряние': 'icons/diving.png',
-  'дыхание': 'icons/breathing.png',
-  'соревнование': 'icons/competition.png',
-  'движение': 'icons/speed.png',
-  'разминка': 'icons/group.png',
-  'адаптация': 'icons/group.png',
-  'развлечение': 'icons/group.png',
-  'маленькая группа': 'icons/group.png',
-  'средняя группа': 'icons/group.png',
-  'большая группа': 'icons/group.png',
-  'очень большая группа': 'icons/group.png',
-  'короткая': 'icons/group.png',
-  'средняя': 'icons/group.png',
-  'длинная': 'icons/group.png'
+  'мяч': 'ball.png',
+  'скорость': 'speed.png',
+  'координация': 'coordination.png',
+  'борьба': 'competition.png',
+  'эстафета': 'competition.png',
+  'парная': 'pair.png',
+  'ныряние': 'diving.png',
+  'дыхание': 'breathing.png',
+  'соревнование': 'competition.png',
+  'движение': 'speed.png',
+  'разминка': 'group.png',
+  'адаптация': 'group.png',
+  'развлечение': 'group.png',
+  'маленькая группа': 'group.png',
+  'средняя группа': 'group.png',
+  'большая группа': 'group.png',
+  'очень большая группа': 'group.png',
+  'короткая': 'group.png',
+  'средняя': 'group.png',
+  'длинная': 'group.png'
 };
 
 // Дополняет каждую игру категориями: размер группы и длительность
@@ -184,7 +184,7 @@ function enrichGamesWithCategories() {
     game.instruction = instructionsMap[game.id] || '';
     // Назначаем иконку по первой подходящей категории
     const primaryCat = game.categories.find(cat => iconMap[cat]);
-    game.icon = primaryCat ? iconMap[primaryCat] : 'icons/group.png';
+    game.icon = primaryCat ? iconMap[primaryCat] : 'group.png';
     return game;
   });
 }
