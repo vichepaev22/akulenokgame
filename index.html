@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>Выбор игры на воде</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Игры на воде для тренеров</h1>
+    <p>Выберите количество детей и длительность тренировки, чтобы подобрать подходящие игры.</p>
+  </header>
+  <main>
+    <section id="form-section">
+      <form id="game-form">
+        <label for="numChildren">Количество детей:</label>
+        <select id="numChildren" name="numChildren" required></select>
+        <label for="duration">Длительность тренировки (мин):</label>
+        <select id="duration" name="duration" required></select>
+        <button type="submit">Подобрать игры</button>
+        <button type="button" id="randomBtn">Случайная игра</button>
+
+        <!-- Фильтры по категориям -->
+        <div id="categoryFilters" class="filters">
+          <!-- чекбоксы и заголовок будут динамически добавлены скриптом -->
+        </div>
+      </form>
+    </section>
+    <section id="results-section">
+      <h2>Рекомендуемые игры</h2>
+      <div id="results"></div>
+    </section>
+  </main>
+  <footer>
+    <p>Источник: методические материалы по играм на воде.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
